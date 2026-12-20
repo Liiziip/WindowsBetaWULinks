@@ -1,0 +1,2 @@
+http://download.windowsupdate.com/msdownload/update/software/crup/2012/07/windows8-rt-kb999068-x64_b440af30e84713bd3c52c1cab480e8137b9183c5.cab
+http://download.windowsupdate.com/msdownload/update/software/crup/2012/07/windows8-rt-kb999068-x64_d561793f0720d2e685033a9ca76dbe6084a2cf99.msu
