@@ -1,0 +1,12 @@
+http://download.windowsupdate.com/msdownload/update/software/crup/2009/05/windows6.1-kb970789-x86-rc_8d47f23dedf5bfeea801c05c2bc8f39414092299.cab
+http://download.windowsupdate.com/msdownload/update/software/crup/2009/05/windows6.1-kb970789-x86-rc_be7f19b8e16db2e83307e24db628c5a8e0cede84.msu
+http://download.windowsupdate.com/msdownload/update/software/secu/2009/07/windows6.1-kb973540-x86-rc_94c8001fba04ff1578d77977a18775532e934d33.cab
+http://download.windowsupdate.com/msdownload/update/software/secu/2009/07/windows6.1-kb973540-x86-rc_f8239de318344e8a5640d8436ea229009446209b.msu
+http://download.windowsupdate.com/msdownload/update/software/secu/2009/08/windows6.1-kb971961-x86-rc_37e4519b81424675826b4a4fadaeb3f5b10f0fd2.msu
+http://download.windowsupdate.com/msdownload/update/software/secu/2009/08/windows6.1-kb971961-x86-rc_4c0319b3d67301072b12673e9cef15c18a2eea21.psf
+http://download.windowsupdate.com/msdownload/update/software/secu/2009/08/windows6.1-kb971961-x86-rc_880222908b390f97ec4f8e6e5168855d6d4e34c1.cab
+http://download.windowsupdate.com/msdownload/update/software/secu/2009/08/windows6.1-kb971961-x86-rc-express_e8f9748067ff2436034100383c7967bbefaa25be.cab
+http://download.windowsupdate.com/msdownload/update/software/updt/2009/05/windows6.1-kb970858-x86-rc_b7b3149bc5a3a6052c94cb5826608996075b3914.msu
+http://download.windowsupdate.com/msdownload/update/software/updt/2009/05/windows6.1-kb970858-x86-rc_dac83c4c0168b265262e4767b084975ebb084137.cab
+http://download.windowsupdate.com/msdownload/update/software/updt/2009/05/windows6.1-kb970858-x86-rc_fc857b5022642d258c92c4755e3e64121c6142f7.psf
+http://download.windowsupdate.com/msdownload/update/software/updt/2009/05/windows6.1-kb970858-x86-rc-express_550c04985c0ee55101d3fcb39b6f1dd478638f8f.cab

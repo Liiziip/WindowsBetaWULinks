@@ -1,0 +1,6 @@
+http://download.windowsupdate.com/msdownload/update/software/secu/2009/04/windows6.1-kb963027-x64-beta_0ba8740537e91fe1e3080ae612badcd146db2f44.psf
+http://download.windowsupdate.com/msdownload/update/software/secu/2009/04/windows6.1-kb963027-x64-beta_3457d718fdbc5efb9fdf208f6b26d1c86df67e68.msu
+http://download.windowsupdate.com/msdownload/update/software/secu/2009/04/windows6.1-kb963027-x64-beta_71aa844a9a9f121f77b34e38a0d1a2bd3bde1e47.cab
+http://download.windowsupdate.com/msdownload/update/software/secu/2009/04/windows6.1-kb963027-x64-beta-express_f22eb892e278927594d40db7c7bd1023d1bcdd6e.cab
+http://download.windowsupdate.com/msdownload/update/software/secu/2009/06/windows6.1-kb969897-x64-beta_4e231c0c32faee764e0fa38f1c86b28d052083ab.cab
+http://download.windowsupdate.com/msdownload/update/software/secu/2009/06/windows6.1-kb969897-x64-beta_8da50bd3b8398f9867973c1a3db54f8e15626a8e.msu

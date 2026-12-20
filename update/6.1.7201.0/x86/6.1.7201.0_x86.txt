@@ -1,0 +1,2 @@
+http://download.windowsupdate.com/msdownload/update/software/svpk/2009/06/windows6.1-kb777776-x86_305f75ce8167e3b2278b68b3f53641e1f924befc.cab
+http://download.windowsupdate.com/msdownload/update/software/svpk/2009/06/windows6.1-kb777776-x86-express_63e6f1ffabd90f61c50ecaff2e28ed6efefd8679.cab
